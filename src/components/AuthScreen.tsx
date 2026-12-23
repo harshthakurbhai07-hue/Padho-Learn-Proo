@@ -347,4 +347,5 @@ export const AuthScreen: React.FC<AuthScreenProps> = ({
         </div>
       </div>
     </div>
-  );
+    );
+}
