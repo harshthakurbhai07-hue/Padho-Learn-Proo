@@ -1,0 +1,32 @@
+{
+  "id": "/",
+  "name": "padho Learn Pro",
+  "short_name": "padho Pro",
+  "description": "Complete JEE Main & Advanced preparation suite with mind maps, flashcards, CBT mock tests, focus timer, and AI doubt solver.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait-primary",
+  "theme_color": "#080d14",
+  "background_color": "#080d14",
+  "icons": [
+    {
+      "src": "/icon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}
