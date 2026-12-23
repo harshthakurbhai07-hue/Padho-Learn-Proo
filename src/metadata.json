@@ -1,0 +1,8 @@
+{
+  "name": "पढ़ो Learn Pro",
+  "description": "पढ़ो Learn Pro — Complete JEE Main \u0026 Advanced preparation suite with 87 chapters, 1,000+ topics, interactive mind maps, 50 flashcards per chapter, 40 JEE Advanced papers, 45,000+ question engine, CBT test series, focus timer, AI doubt solver, and full customization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
